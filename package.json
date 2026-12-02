@@ -2,6 +2,7 @@
   "name": "pcosing-cleanup",
   "version": "1.0.0",
   "dependencies": {
+    "agora-token": "^2.0.5",
     "cloudinary": "^2.5.1",
     "firebase-admin": "^12.6.0"
   }
